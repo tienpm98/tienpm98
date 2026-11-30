@@ -1,10 +1,20 @@
-### Hi, I'm Phạm Minh Tiến 👋
+### Hi, I'm Phạm Minh Tiến
 
-Frontend Developer in Hanoi with 6+ years of experience building production web apps with **React, Next.js, Vue/Nuxt and Angular**. For the last 3+ years I have built customer-facing fintech platforms (FX trading portal, crypto exchange, partner portal), including secure 2FA, deposit and withdrawal flows.
+Frontend developer in Hanoi. I have spent 6+ years building production web apps with React, Next.js, Angular and Vue / Nuxt. For the last 3+ years that has been customer-facing fintech: an FX trading portal, a crypto exchange and a partner portal, including 2FA, deposit and withdrawal flows.
 
-- 🧰 **Stack:** TypeScript · React 18 · Next.js 14 · Vue 2/3 · Nuxt · Angular · Redux Toolkit / Saga · Nx · MUI · Tailwind · Storybook · Jest / Vitest
-- 🤖 **AI-assisted engineering:** Claude Code (skills, subagents, hooks) · Codex · MCP (Figma, Jira, Playwright), always with human review
-- 🌏 **Languages:** Vietnamese (native), English (professional working proficiency)
+I care about how a frontend holds up as it grows: Nx monorepos, micro-frontends with Module Federation, clear API / state / UI layers and dependency rules the linter enforces.
 
-📄 **CV:** [tienpm98.github.io](https://tienpm98.github.io) · [Tiếng Việt](https://tienpm98.github.io/vi.html)
-📫 **Contact:** phaminhtien2424@gmail.com
+#### Open source
+
+- Ghostfolio: [date shift of the all time high in time zones behind UTC](https://github.com/ghostfolio/ghostfolio/pull/8496)
+- Ghostfolio: [quantity of imported dividends on the ex-dividend date](https://github.com/ghostfolio/ghostfolio/pull/8498)
+- Bigcapital: [tax added to line totals of tax-exclusive sales PDFs](https://github.com/bigcapitalhq/bigcapital/pull/1779)
+
+#### Stack
+
+TypeScript, React 18 / 19, Next.js 14 / 16, Angular, Vue 2 / 3, Nuxt, Redux Toolkit / Saga, Nx, Module Federation, MUI, Tailwind, Storybook, Jest / Vitest, Playwright
+
+Day to day I also work with Claude Code and Codex, and review every change myself.
+
+CV: [tienpm98.github.io](https://tienpm98.github.io) ([Tiếng Việt](https://tienpm98.github.io/vi.html))
+Contact: phaminhtien2424@gmail.com
