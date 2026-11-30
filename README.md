@@ -12,7 +12,7 @@ I care about how a frontend holds up as it grows: Nx monorepos, micro-frontends 
 
 #### Stack
 
-TypeScript, React 18 / 19, Next.js 14 / 16, Angular, Vue 2 / 3, Nuxt, Redux Toolkit / Saga, Nx, Module Federation, MUI, Tailwind, Storybook, Jest / Vitest, Playwright
+TypeScript, React, Next.js, Angular, Vue 2 / 3, Nuxt, Redux Toolkit / Saga, Nx, Module Federation, MUI, Tailwind, Storybook, Jest / Vitest, Playwright
 
 Day to day I also work with Claude Code and Codex, and review every change myself.
 
