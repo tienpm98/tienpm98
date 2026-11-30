@@ -16,5 +16,5 @@ TypeScript, React 18 / 19, Next.js 14 / 16, Angular, Vue 2 / 3, Nuxt, Redux Tool
 
 Day to day I also work with Claude Code and Codex, and review every change myself.
 
-CV: [tienpm98.github.io](https://tienpm98.github.io) ([Tiếng Việt](https://tienpm98.github.io/vi.html))
+Portfolio: [tienpm98.github.io](https://tienpm98.github.io) · CV: [PDF](https://tienpm98.github.io/CV.pdf) ([Tiếng Việt](https://tienpm98.github.io/CV_VI.pdf))
 Contact: phaminhtien2424@gmail.com
