@@ -1,6 +1,6 @@
 ### Hi, I'm Phạm Minh Tiến
 
-Frontend developer in Hanoi. I have spent 6+ years building production web apps with React, Next.js, Angular and Vue / Nuxt. For the last 3+ years that has been customer-facing fintech: an FX trading portal, a crypto exchange and a partner portal, including 2FA, deposit and withdrawal flows.
+Frontend developer in Hanoi. I have spent 5+ years building production web apps with React, Next.js, Angular and Vue / Nuxt. For the last 3+ years that has been customer-facing fintech: an FX trading portal, a crypto exchange and a partner portal, including 2FA, deposit and withdrawal flows.
 
 I care about how a frontend holds up as it grows: Nx monorepos, micro-frontends with Module Federation, clear API / state / UI layers and dependency rules the linter enforces.
 
